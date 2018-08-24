@@ -1,5 +1,7 @@
 **abstracts:**  
 学习安卓调用opencv  
+**references:**  
+* https://blog.csdn.net/xuyankuanrong/article/category/7353598
 
 opencv配置
 ----------
