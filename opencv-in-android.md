@@ -9,10 +9,10 @@ opencv配置
 ```
 set(CMAKE_VERBOSE_MAKEFILE on)
 # OPENCV_LIB
-set(OPENCV_LIB "/add/your/path/Opencv-android-sdk/sdk/native/libs")
+set(OPENCV_LIB "/add/your/path/OpenCV-android-sdk/sdk/native/libs")
 
 # 头文件
-include_directories(/add/your/path/Opencv-android-sdk/sdk/native/jni/include)
+include_directories(/add/your/path/OpenCV-android-sdk/sdk/native/jni/include)
 
 add_library(libopencv SHARED IMPORTED)
 set_target_properties(libopencv
