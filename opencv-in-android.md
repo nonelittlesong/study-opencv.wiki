@@ -39,7 +39,7 @@ target_link_libraries(native-lib
 ```
 
 ## Troubleshotting
-** 1. 在使用android studio编译opencv的静态库时，无法引用stl库**  
+**1. 在使用android studio编译opencv的静态库时，无法引用stl库**  
 新版的android studio默认使用c++_static  
 而opencv使用的是gnustl_static  
 因此要build.gradle要配置如下参数  
