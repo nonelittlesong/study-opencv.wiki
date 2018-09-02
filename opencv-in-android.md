@@ -44,3 +44,4 @@ target_link_libraries(native-lib
 而opencv使用的是gnustl_static  
 因此要build.gradle要配置如下参数  
 `arguments "-DANDROID_STL=gnustl_static"`  
+详情翻墙参考[android ndk 指南](https://developer.android.com/ndk/guides/cpp-support?hl=zh-cn)  
